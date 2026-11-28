@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "purpose": "Correct the canonical ownership and display name of the 1056/1 pillow-block base family before the immutable archive is imported into SCRIPT.",
+  "targetFamilyCode": "PFAM-کفی-یاتاقان-صن-GENERIC-PILLOW-BLOCK-296",
+  "sourceFamilyCode": "PFAM-حفاظ-و-کاور-مح-GENERIC-BEARING-SAFE-222",
+  "newFamilyName": "کفی کامل یاتاقان",
+  "skuCodeToMove": "10042",
+  "skuNames": {
+    "10042": "کفی کامل یاتاقان ۱۰×۱۶ (کد 1056/1)",
+    "37180": "کفی کامل یاتاقان ۱۲×۱۲ (کد 1056/1)",
+    "38905": "کفی کامل یاتاقان ۱۲×۱۲ (کد 1056/210)",
+    "38949": "کفی کامل یاتاقان (کد 1056/208)",
+    "40076": "کفی کامل یاتاقان ۱۲×۱۲ (کد 1056/207/208)",
+    "40078": "کفی کامل یاتاقان ۱۰×۱۰ (کد 1056/1)",
+    "90018": "کفی کامل یاتاقان ۱۰×۱۰ (کد 1056)"
+  },
+  "dimensions": {
+    "10042": "10*16",
+    "37180": "12*12",
+    "40078": "10*10"
+  },
+  "profile": "PILLOW_BLOCK_BASE_PLATE_CODE_1056",
+  "categorySlug": "excel-v2-13-2",
+  "submenuName": "انواع یاتاقان",
+  "leafName": "کفی کامل یاتاقان",
+  "familyImageToRemove": "/images/nonbelt-studio/pillow-block-base.jpg",
+  "unassignImage": {
+    "skuCode": "10042",
+    "url": "/storage/products/catalog/e(695).png",
+    "reason": "Visual review shows a curved bearing safety guard, not a 1056/1 pillow-block base plate. Keep the image in the 869-image archive but do not attach it to this SKU."
+  },
+  "excludedImageReference": {
+    "url": "/storage/products/catalog/e(236).png",
+    "currentSkuCode": "32156",
+    "reason": "This is a tile-stacker guide/bracket image and is not a pillow-block base plate."
+  },
+  "policy": "Do not substitute related bearing or guide images. If no verified family or SKU image remains, keep the product image blank until the correct photo or technical drawing is supplied."
+}
