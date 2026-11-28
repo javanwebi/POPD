@@ -1,18 +1,15 @@
 {
   "schemaVersion": 1,
-  "purpose": "Correct the canonical ownership and display name of the 1056/1 pillow-block base family before the immutable archive is imported into SCRIPT.",
-  "targetFamilyCode": "PFAM-کفی-یاتاقان-صن-GENERIC-PILLOW-BLOCK-296",
+  "purpose": "Reconcile the 1056/1 pillow-block family with the owner-confirmed production family row and image ownership before the immutable archive is imported into SCRIPT.",
+  "previousTargetFamilyCode": "PFAM-کفی-یاتاقان-صن-GENERIC-PILLOW-BLOCK-296",
+  "targetFamilyCode": "PFAM-کفی-یاتاقان-صن-GENERIC--PILLOW-BLOCK-279",
   "sourceFamilyCode": "PFAM-حفاظ-و-کاور-مح-GENERIC-BEARING-SAFE-222",
   "newFamilyName": "کفی کامل یاتاقان",
   "skuCodeToMove": "10042",
   "skuNames": {
-    "10042": "کفی کامل یاتاقان ۱۰×۱۶ (کد 1056/1)",
-    "37180": "کفی کامل یاتاقان ۱۲×۱۲ (کد 1056/1)",
-    "38905": "کفی کامل یاتاقان ۱۲×۱۲ (کد 1056/210)",
-    "38949": "کفی کامل یاتاقان (کد 1056/208)",
-    "40076": "کفی کامل یاتاقان ۱۲×۱۲ (کد 1056/207/208)",
-    "40078": "کفی کامل یاتاقان ۱۰×۱۰ (کد 1056/1)",
-    "90018": "کفی کامل یاتاقان ۱۰×۱۰ (کد 1056)"
+    "10042": "کفی کامل یاتاقان — 10×16",
+    "37180": "کفی کامل یاتاقان — 12×12 — 1056/1",
+    "40078": "کفی کامل یاتاقان — 10×10 — 1056/1"
   },
   "dimensions": {
     "10042": "10*16",
@@ -22,17 +19,24 @@
   "profile": "PILLOW_BLOCK_BASE_PLATE_CODE_1056",
   "categorySlug": "excel-v2-13-2",
   "submenuName": "انواع یاتاقان",
-  "leafName": "کفی کامل یاتاقان",
+  "leafName": "یاتاقان و انواع محافظ یاتاقان",
   "familyImageToRemove": "/images/nonbelt-studio/pillow-block-base.jpg",
+  "familyImageToAssign": {
+    "currentSkuCode": "32156",
+    "id": "FAM-FAM-35635-e(236).png",
+    "url": "/storage/products/catalog/e(236).png",
+    "fileName": "e(236).png",
+    "title": "کفی کامل یاتاقان — تصویر مرجع خانواده (تصویر 236)",
+    "titleEn": "Pillow block base plate family reference",
+    "partClass": "pillow_block_base_plate",
+    "scope": "family",
+    "identityVerified": true,
+    "order": 0
+  },
   "unassignImage": {
     "skuCode": "10042",
     "url": "/storage/products/catalog/e(695).png",
-    "reason": "Visual review shows a curved bearing safety guard, not a 1056/1 pillow-block base plate. Keep the image in the 869-image archive but do not attach it to this SKU."
+    "reason": "The source image depicts a bearing safety guard, not the 1056/1 pillow-block base. Keep it unassigned; do not substitute it for a SKU photo."
   },
-  "excludedImageReference": {
-    "url": "/storage/products/catalog/e(236).png",
-    "currentSkuCode": "32156",
-    "reason": "This is a tile-stacker guide/bracket image and is not a pillow-block base plate."
-  },
-  "policy": "Do not substitute related bearing or guide images. If no verified family or SKU image remains, keep the product image blank until the correct photo or technical drawing is supplied."
+  "policy": "The owner-confirmed family image e(236).png is the only family image to show for this family. SKU-level images remain blank for 10042, 37180, and 40078 until exact SKU photographs or drawings are verified."
 }
